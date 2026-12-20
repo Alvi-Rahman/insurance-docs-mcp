@@ -4,6 +4,16 @@ A read-only MCP server that lets ChatGPT (or any MCP client) read insurance subm
 
 All documents in `data/` are synthetic. The companies, addresses and values are invented.
 
+## In ChatGPT
+
+Connected as a custom plugin, asked which Northwind locations need fixing before pricing:
+
+![ChatGPT using the validate_sov tool to list problem locations with cell references](docs/images/chatgpt-validate-sov.png)
+
+The model builds its answer from the tool output, then turns it into a checklist. It labels figures it calculated itself (such as an adjusted TIV) as calculated, as the server's instructions ask:
+
+![Remediation checklist ChatGPT produced from the validation results](docs/images/chatgpt-checklist.png)
+
 ## Why it exists
 
 Underwriters receive SOVs in every layout imaginable: title rows above the header, "Bldg Value" in one file and "Buildings" in the next, currency typed as text, total rows mixed in with locations. Slips state limits as "£1.5m AGG" or "GBP 5,000,000 any one occurrence and in the aggregate". A model can read these, but a reviewer still needs to know where each number came from. Every value this server returns has a source attached.

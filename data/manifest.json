@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sov-northwind-2027",
+    "file": "northwind_sov_2027.xlsx",
+    "org": "demo",
+    "title": "Northwind Retail Properties - Statement of Values 2027"
+  },
+  {
+    "id": "slip-northwind-2027",
+    "file": "northwind_property_slip.pdf",
+    "org": "demo",
+    "title": "Northwind Retail Properties - Property Slip 2027"
+  },
+  {
+    "id": "sov-harbour",
+    "file": "harbour_logistics_sov.xlsx",
+    "org": "demo",
+    "title": "Harbour Logistics - Statement of Values"
+  },
+  {
+    "id": "slip-harbour",
+    "file": "harbour_logistics_slip.pdf",
+    "org": "demo",
+    "title": "Harbour Logistics - Property Slip"
+  },
+  {
+    "id": "sov-acme",
+    "file": "acme_labs_sov.xlsx",
+    "org": "acme",
+    "title": "Acme Labs - Statement of Values"
+  },
+  {
+    "id": "slip-acme",
+    "file": "acme_labs_slip.pdf",
+    "org": "acme",
+    "title": "Acme Labs - Property Slip"
+  }
+]

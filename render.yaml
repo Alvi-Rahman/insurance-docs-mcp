@@ -1,0 +1,11 @@
+# One-click deploy on Render: New > Blueprint > pick this repository.
+# The free plan sleeps when idle, so the first ChatGPT call after a pause can take ~30 seconds.
+services:
+  - type: web
+    name: insurance-docs-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: AUTH_MODE
+        value: none

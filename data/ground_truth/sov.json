@@ -1,0 +1,305 @@
+{
+  "northwind_sov_2027.xlsx": {
+    "rows": [
+      {
+        "location_id": "NW-001",
+        "address": "14 Market Street",
+        "city": "Leeds",
+        "postcode": "LS1 6DT",
+        "country": "United Kingdom",
+        "construction": "Masonry",
+        "occupancy": "Retail",
+        "year_built": 1988,
+        "building_value": 4200000,
+        "contents_value": 1100000,
+        "bi_value": 600000,
+        "tiv": 5900000
+      },
+      {
+        "location_id": "NW-002",
+        "address": "2 Canal Wharf",
+        "city": "Manchester",
+        "postcode": "M1 3HE",
+        "country": "United Kingdom",
+        "construction": "Steel frame",
+        "occupancy": "Retail",
+        "year_built": 2004,
+        "building_value": 6800000,
+        "contents_value": 1900000,
+        "bi_value": 900000,
+        "tiv": 9600000
+      },
+      {
+        "location_id": "NW-003",
+        "address": "88 High Road",
+        "city": "Sheffield",
+        "postcode": "S1 2GH",
+        "country": "United Kingdom",
+        "construction": "Masonry",
+        "occupancy": "Retail",
+        "year_built": 1972,
+        "building_value": 2150000,
+        "contents_value": 640000,
+        "bi_value": 300000,
+        "tiv": 3090000
+      },
+      {
+        "location_id": "NW-004",
+        "address": "Unit 5 Riverside Park",
+        "city": "Nottingham",
+        "postcode": "NG2 3AE",
+        "country": "United Kingdom",
+        "construction": "Steel frame",
+        "occupancy": "Warehouse",
+        "year_built": 2011,
+        "building_value": 9400000,
+        "contents_value": 3200000,
+        "bi_value": 1500000,
+        "tiv": 14100000
+      },
+      {
+        "location_id": "NW-005",
+        "address": "31 Castle Gate",
+        "city": "York",
+        "postcode": null,
+        "country": "United Kingdom",
+        "construction": "Timber frame",
+        "occupancy": "Retail",
+        "year_built": 1931,
+        "building_value": 1300000,
+        "contents_value": 420000,
+        "bi_value": 180000,
+        "tiv": 1900000
+      },
+      {
+        "location_id": "NW-006",
+        "address": "7 Station Approach",
+        "city": "Leicester",
+        "postcode": "LE1 1AA",
+        "country": "United Kingdom",
+        "construction": "Masonry",
+        "occupancy": "Office",
+        "year_built": 1995,
+        "building_value": 3050000,
+        "contents_value": 510000,
+        "bi_value": 250000,
+        "tiv": 3900000
+      },
+      {
+        "location_id": "NW-007",
+        "address": "14 Market Street",
+        "city": "Leeds",
+        "postcode": "LS1 6DT",
+        "country": "United Kingdom",
+        "construction": "Masonry",
+        "occupancy": "Retail",
+        "year_built": 1988,
+        "building_value": 4200000,
+        "contents_value": 1100000,
+        "bi_value": 600000,
+        "tiv": 5900000
+      },
+      {
+        "location_id": "NW-008",
+        "address": "Plot 12 Trident Way",
+        "city": "Derby",
+        "postcode": "DE24 8UU",
+        "country": "United Kingdom",
+        "construction": "Steel frame",
+        "occupancy": "Warehouse",
+        "year_built": 2016,
+        "building_value": 11750000,
+        "contents_value": 4600000,
+        "bi_value": 2000000,
+        "tiv": 18350000
+      },
+      {
+        "location_id": "NW-009",
+        "address": "40 Queen Street",
+        "city": "Newcastle",
+        "postcode": "NE1 3UG",
+        "country": "United Kingdom",
+        "construction": "Concrete",
+        "occupancy": "Retail",
+        "year_built": 1999,
+        "building_value": 5500000,
+        "contents_value": 1450000,
+        "bi_value": 700000,
+        "tiv": 7650000
+      },
+      {
+        "location_id": "NW-010",
+        "address": "3 Abbey Lane",
+        "city": "Durham",
+        "postcode": "DH1 3EE",
+        "country": "United Kingdom",
+        "construction": "Masonry",
+        "occupancy": "Retail",
+        "year_built": 1964,
+        "building_value": 1850000,
+        "contents_value": 380000,
+        "bi_value": 150000,
+        "tiv": 2380000
+      }
+    ],
+    "issues": [
+      {
+        "location_id": "NW-005",
+        "code": "missing_postcode"
+      },
+      {
+        "location_id": "NW-006",
+        "code": "tiv_mismatch"
+      },
+      {
+        "location_id": "NW-007",
+        "code": "duplicate_address"
+      }
+    ]
+  },
+  "harbour_logistics_sov.xlsx": {
+    "rows": [
+      {
+        "location_id": "HL-01",
+        "address": "Dock Road North",
+        "city": "Southampton",
+        "postcode": "SO14 3GG",
+        "country": null,
+        "construction": "Steel frame",
+        "occupancy": "Warehouse",
+        "year_built": 2008,
+        "building_value": 14200000,
+        "contents_value": 6100000,
+        "bi_value": 2800000,
+        "tiv": 23100000
+      },
+      {
+        "location_id": "HL-02",
+        "address": "Berth 7 Container Terminal",
+        "city": "Felixstowe",
+        "postcode": "IP11 4SR",
+        "country": null,
+        "construction": "Steel frame",
+        "occupancy": "Warehouse",
+        "year_built": 2013,
+        "building_value": 18900000,
+        "contents_value": 7400000,
+        "bi_value": 3600000,
+        "tiv": 29900000
+      },
+      {
+        "location_id": "HL-03",
+        "address": "12 Freightliner Way",
+        "city": "Bristol",
+        "postcode": "BS11 9DB",
+        "country": null,
+        "construction": "Concrete",
+        "occupancy": "Cold storage",
+        "year_built": 2091,
+        "building_value": 7300000,
+        "contents_value": 5250000,
+        "bi_value": 1900000,
+        "tiv": 14450000
+      },
+      {
+        "location_id": "HL-04",
+        "address": "Haulage House, Kings Rd",
+        "city": "Immingham",
+        "postcode": "DN40 2LZ",
+        "country": null,
+        "construction": "Masonry",
+        "occupancy": "Office",
+        "year_built": 1983,
+        "building_value": 2400000,
+        "contents_value": 350000,
+        "bi_value": 400000,
+        "tiv": 3150000
+      },
+      {
+        "location_id": "HL-05",
+        "address": "Gate 3 Logistics Park",
+        "city": "Tilbury",
+        "postcode": "RM18 7EH",
+        "country": null,
+        "construction": "Steel frame",
+        "occupancy": "Warehouse",
+        "year_built": 2019,
+        "building_value": 21600000,
+        "contents_value": 8800000,
+        "bi_value": 4100000,
+        "tiv": 34500000
+      },
+      {
+        "location_id": "HL-06",
+        "address": "Unit 9 Portside",
+        "city": "Liverpool",
+        "postcode": "L20 1XX9",
+        "country": null,
+        "construction": "Steel frame",
+        "occupancy": "Warehouse",
+        "year_built": 2002,
+        "building_value": 9750000,
+        "contents_value": 3300000,
+        "bi_value": 1250000,
+        "tiv": 14300000
+      }
+    ],
+    "issues": [
+      {
+        "location_id": "HL-03",
+        "code": "year_built_out_of_range"
+      },
+      {
+        "location_id": "HL-06",
+        "code": "invalid_postcode"
+      }
+    ]
+  },
+  "acme_labs_sov.xlsx": {
+    "rows": [
+      {
+        "location_id": "AC-1",
+        "address": "1 Innovation Square",
+        "city": "Cambridge",
+        "postcode": "CB1 2JD",
+        "country": "United Kingdom",
+        "construction": "Concrete",
+        "occupancy": "Laboratory",
+        "year_built": 2018,
+        "building_value": 16000000,
+        "contents_value": 12500000,
+        "bi_value": 5000000,
+        "tiv": 33500000
+      },
+      {
+        "location_id": "AC-2",
+        "address": "22 Science Park",
+        "city": "Oxford",
+        "postcode": "OX4 4GA",
+        "country": "United Kingdom",
+        "construction": "Steel frame",
+        "occupancy": "Laboratory",
+        "year_built": 2012,
+        "building_value": 9800000,
+        "contents_value": 7200000,
+        "bi_value": 3100000,
+        "tiv": 20100000
+      },
+      {
+        "location_id": "AC-3",
+        "address": "5 Mill Lane",
+        "city": "Reading",
+        "postcode": "RG1 6HL",
+        "country": "United Kingdom",
+        "construction": "Masonry",
+        "occupancy": "Office",
+        "year_built": 1979,
+        "building_value": 3600000,
+        "contents_value": 600000,
+        "bi_value": 450000,
+        "tiv": 4650000
+      }
+    ],
+    "issues": []
+  }
+}

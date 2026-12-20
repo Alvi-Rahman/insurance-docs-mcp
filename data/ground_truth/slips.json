@@ -1,0 +1,134 @@
+{
+  "northwind_property_slip.pdf": [
+    {
+      "kind": "sublimit",
+      "peril": "Flood",
+      "currency": "GBP",
+      "amount": 5000000,
+      "percent": null,
+      "minimum": null,
+      "basis": "any_one_occurrence_and_aggregate"
+    },
+    {
+      "kind": "sublimit",
+      "peril": "Earthquake",
+      "currency": "GBP",
+      "amount": 2500000,
+      "percent": null,
+      "minimum": null,
+      "basis": "aggregate"
+    },
+    {
+      "kind": "sublimit",
+      "peril": "Theft",
+      "currency": "GBP",
+      "amount": 250000,
+      "percent": null,
+      "minimum": null,
+      "basis": "any_one_occurrence"
+    },
+    {
+      "kind": "deductible",
+      "peril": "Flood",
+      "currency": "GBP",
+      "amount": 100000,
+      "percent": null,
+      "minimum": null,
+      "basis": "each_and_every_loss"
+    },
+    {
+      "kind": "deductible",
+      "peril": "Earthquake",
+      "currency": "GBP",
+      "amount": null,
+      "percent": 2.0,
+      "minimum": 50000,
+      "basis": "per_location"
+    },
+    {
+      "kind": "deductible",
+      "peril": "All Other Perils",
+      "currency": "GBP",
+      "amount": 25000,
+      "percent": null,
+      "minimum": null,
+      "basis": "each_and_every_loss"
+    }
+  ],
+  "harbour_logistics_slip.pdf": [
+    {
+      "kind": "sublimit",
+      "peril": "Storm & Flood",
+      "currency": "GBP",
+      "amount": 3000000,
+      "percent": null,
+      "minimum": null,
+      "basis": "any_one_occurrence"
+    },
+    {
+      "kind": "sublimit",
+      "peril": "Machinery Breakdown",
+      "currency": "GBP",
+      "amount": 500000,
+      "percent": null,
+      "minimum": null,
+      "basis": "any_one_occurrence"
+    },
+    {
+      "kind": "sublimit",
+      "peril": "Spoilage of Stock",
+      "currency": "GBP",
+      "amount": 1500000,
+      "percent": null,
+      "minimum": null,
+      "basis": "aggregate"
+    },
+    {
+      "kind": "deductible",
+      "peril": "Storm & Flood",
+      "currency": "GBP",
+      "amount": 50000,
+      "percent": null,
+      "minimum": null,
+      "basis": "each_and_every_loss"
+    },
+    {
+      "kind": "deductible",
+      "peril": "Machinery Breakdown",
+      "currency": "GBP",
+      "amount": 10000,
+      "percent": null,
+      "minimum": null,
+      "basis": "each_and_every_loss"
+    },
+    {
+      "kind": "deductible",
+      "peril": "Spoilage of Stock",
+      "currency": "GBP",
+      "amount": 25000,
+      "percent": null,
+      "minimum": null,
+      "basis": "each_and_every_loss"
+    }
+  ],
+  "acme_labs_slip.pdf": [
+    {
+      "kind": "sublimit",
+      "peril": "Contamination",
+      "currency": "GBP",
+      "amount": 2000000,
+      "percent": null,
+      "minimum": null,
+      "basis": "aggregate"
+    },
+    {
+      "kind": "deductible",
+      "peril": "All Other Perils",
+      "currency": "GBP",
+      "amount": 50000,
+      "percent": null,
+      "minimum": null,
+      "basis": "each_and_every_loss"
+    }
+  ]
+}

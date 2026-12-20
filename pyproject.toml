@@ -1,0 +1,31 @@
+[project]
+name = "insurance-docs-mcp"
+version = "0.1.0"
+description = "Read-only MCP server that lets ChatGPT extract and check insurance statements of values and slips, with source-cell traceability, OAuth and evals."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "mcp>=2.4,<3",
+  "openpyxl>=3.1",
+  "pypdf>=5.0",
+  "pyjwt[crypto]>=2.9",
+  "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "reportlab>=4", "cryptography>=43"]
+
+[project.scripts]
+insurance-docs-mcp = "insurance_docs_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
